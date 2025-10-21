@@ -4,22 +4,6 @@ A comprehensive job referral platform built with FastAPI backend and React front
 
 ## 🚀 Features
 
-### MVP (Must-Have) Features
-- ✅ **Secure Login/Signup** - JWT-based authentication with password hashing
-- ✅ **Profile Creation** - Personal info, education, and employment history
-- ✅ **Job Referral Posting** - Create, update, and manage job referrals
-- ✅ **Dashboard** - Overview of profile details and posted referrals
-- ✅ **Responsive UI** - Modern design with TailwindCSS
-
-### Optional (Good-to-Have) Features
-- ✅ **Search/Filter Referrals** - Search by keywords and filter by status
-- ✅ **Referral Status Tracking** - Open, pending, and closed status management
-- ✅ **Public Referral Feed** - Browse all referrals from the community
-- ✅ **Role-based Authentication** - Secure user management
-- ✅ **Docker Support** - Easy deployment with Docker Compose
-
-## 🛠 Tech Stack
-
 ### Backend
 - **FastAPI** - Modern, fast web framework for building APIs
 - **Redis** - In-memory data store for user data and entities
